@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="14" fill="#192c40">
+<path d="M84 305.2392806785243H892" stroke="#d4dce4"/><text x="74" y="310.2392806785243" text-anchor="end">0.2</text>
+<path d="M84 227.3682583901281H892" stroke="#d4dce4"/><text x="74" y="232.3682583901281" text-anchor="end">0.5</text>
+<path d="M84 168.4611040679171H892" stroke="#d4dce4"/><text x="74" y="173.4611040679171" text-anchor="end">1</text>
+<path d="M84 109.55394974570609H892" stroke="#d4dce4"/><text x="74" y="114.55394974570609" text-anchor="end">2</text>
+<path d="M84 50.64679542349512H892" stroke="#d4dce4"/><text x="74" y="55.64679542349512" text-anchor="end">4</text>
+<text x="84.0" y="381" text-anchor="middle">0</text>
+<text x="241.50487329434696" y="381" text-anchor="middle">10000</text>
+<text x="399.00974658869393" y="381" text-anchor="middle">20000</text>
+<text x="556.514619883041" y="381" text-anchor="middle">30000</text>
+<text x="714.0194931773879" y="381" text-anchor="middle">40000</text>
+<path d="M84 30V360H892" fill="none" stroke="#192c40"/>
+<text x="488" y="410" text-anchor="middle">Cumulative attempted edge transmissions</text>
+<text transform="translate(24 196) rotate(-90)" text-anchor="middle">Median projected-gradient residual</text>
+<g fill="none" stroke="#3153bb" stroke-width="2.4" stroke-dasharray="7 4"><polyline points="84.00,44.40 95.34,108.20 106.68,141.64 118.02,161.05 129.36,173.30 140.70,177.60 152.04,187.22 163.38,190.79 174.72,195.92 186.06,187.87 197.40,201.00 208.74,188.94 220.08,178.29 231.42,195.04 242.76,206.86 254.11,198.66 265.45,199.45"/><path d="M655 40h40"/></g><text x="704" y="45">RC-ISAC (8)</text><text x="270.4456140350877" y="203.4476452866908" fill="#3153bb">0.694</text>
+<g fill="none" stroke="#254698" stroke-width="2.4" stroke-dasharray="none"><polyline points="84.00,44.40 129.36,105.87 174.72,147.35 220.08,175.46 265.45,201.01 310.81,222.81 356.17,235.08 401.53,251.03 446.89,268.39 492.25,283.45 537.61,292.71 582.98,302.62 628.34,309.17 673.70,317.37 719.06,322.19 764.42,325.98 809.78,327.90"/><path d="M655 61h40"/></g><text x="704" y="66">RC-ISAC (32)</text><text x="814.7824561403509" y="331.904146466687" fill="#254698">0.153</text>
+<g fill="none" stroke="#067a77" stroke-width="2.4" stroke-dasharray="8 3 2 3"><polyline points="84.00,44.40 95.34,108.20 107.53,144.26 123.41,177.01 142.54,205.84 164.09,225.34 187.76,239.89 213.56,252.75 240.92,270.04 269.84,283.59 300.18,295.42 331.79,302.58 364.39,313.59 398.41,318.30 433.42,320.57 469.29,323.78 506.14,334.04"/><path d="M655 82h40"/></g><text x="704" y="87">RC-ISAC (growing)</text><text x="511.14456140350876" y="338.04311159874743" fill="#067a77">0.143</text>
+<g fill="none" stroke="#b54136" stroke-width="2.4" stroke-dasharray="2 4"><polyline points="84.00,44.40 129.36,103.37 174.72,145.57 220.08,172.61 265.45,196.12 310.81,211.67 356.17,225.66 401.53,241.24 446.89,248.54 492.25,258.23 537.61,267.74 582.98,271.68 628.34,270.53 673.70,267.03 719.06,287.55 764.42,275.76 809.78,296.11"/><path d="M655 103h40"/></g><text x="704" y="108">Raw shares (32)</text><text x="814.7824561403509" y="300.105109225249" fill="#b54136">0.223</text>
+<g fill="none" stroke="#172125" stroke-width="2.4" stroke-dasharray="none"><polyline points="84.00,44.40 88.25,44.40 96.13,105.80 104.00,147.33 111.88,175.46 119.75,200.91 127.63,222.68 135.50,234.98 143.38,250.94 151.25,268.28 159.13,283.40 167.01,292.63 174.88,302.59 182.76,309.12 190.63,317.26 198.51,322.17 206.38,325.80 214.26,327.93"/><path d="M655 124h40"/></g><text x="704" y="129">Directed tree (5)</text><text x="219.25653021442494" y="331.92726908070085" fill="#172125">0.153</text>
+</g></svg>

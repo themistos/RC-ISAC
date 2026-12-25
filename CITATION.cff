@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying RC-ISAC paper when reusing the simulations."
+type: software
+title: "RC-ISAC: Simulation Code and Reproduction Protocol"
+version: 1.0.0
+authors:
+  - family-names: Charalambous
+    given-names: Themistoklis
+  - family-names: Makridis
+    given-names: Evagoras
+  - family-names: Rikos
+    given-names: Apostolos I.
+  - family-names: Oliva
+    given-names: Gabriele

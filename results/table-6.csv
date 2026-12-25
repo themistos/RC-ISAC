@@ -1,0 +1,9 @@
+case,method,setup_ms,later_ms,changes,joint_updates
+0,tuned-static,4.8384,188.6976,0.0,17.0
+0,tuned-rerouting,13.824,124.416,4.5,7.5
+1,tuned-static,4.8384,188.6976,0.0,14.5
+1,tuned-rerouting,4.8384,188.6976,18.0,5.5
+2,tuned-static,4.8384,0.0,0.0,170.0
+2,tuned-rerouting,9.331199999999999,37.324799999999996,3.0,80.5
+3,tuned-static,4.8384,4.8384,0.0,20.0
+3,tuned-rerouting,9.331199999999999,9.331199999999999,1.0,7.0
