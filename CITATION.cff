@@ -1,8 +1,7 @@
 cff-version: 1.2.0
-message: "Please cite this software and the accompanying RC-ISAC paper when reusing the simulations."
-type: software
+message: "If you use this software, please cite it as below."
 title: "RC-ISAC: Simulation Code and Reproduction Protocol"
-version: 1.0.0
+type: software
 authors:
   - family-names: Charalambous
     given-names: Themistoklis
@@ -12,3 +11,12 @@ authors:
     given-names: Apostolos I.
   - family-names: Oliva
     given-names: Gabriele
+version: "1.0.0"
+repository-code: "https://github.com/themistos/RC-ISAC"
+keywords:
+  - Integrated sensing and communication
+  - Distributed optimization
+  - Ratio consensus
+  - Cell-free beamforming
+  - Directed networks
+  - Packet losses
